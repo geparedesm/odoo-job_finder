@@ -1,11 +1,12 @@
 {
     "name": "Job Finder",
     "summary": "Foundation for an online portfolio and job search",
-    "version": "19.0.1.2.0",
+    "version": "19.0.1.3.0",
     "category": "Human Resources",
     "depends": ["base", "web", "website"],
     "external_dependencies": {"python": ["pypdf"]},
     "data": [
+        "security/job_finder_groups.xml",
         "security/ir.model.access.csv",
         "security/job_profile_security.xml",
         "data/website_data.xml",

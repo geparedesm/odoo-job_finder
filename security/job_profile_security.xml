@@ -3,7 +3,7 @@
     <record id="job_profile_rule_user" model="ir.rule">
         <field name="name">Own profile</field>
         <field name="model_id" ref="model_job_profile"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('user_id', '=', user.id)]</field>
         <field name="perm_read" eval="True"/>
         <field name="perm_write" eval="True"/>
@@ -25,7 +25,7 @@
     <record id="experience_rule_user" model="ir.rule">
         <field name="name">Own profile experience</field>
         <field name="model_id" ref="model_job_finder_experience"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('profile_id.user_id', '=', user.id)]</field>
     </record>
     <record id="experience_rule_system" model="ir.rule">
@@ -37,7 +37,7 @@
     <record id="project_rule_user" model="ir.rule">
         <field name="name">Own profile projects</field>
         <field name="model_id" ref="model_job_finder_project"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('profile_id.user_id', '=', user.id)]</field>
     </record>
     <record id="project_rule_system" model="ir.rule">
@@ -49,7 +49,7 @@
     <record id="skill_group_rule_user" model="ir.rule">
         <field name="name">Own profile skill groups</field>
         <field name="model_id" ref="model_job_finder_skill_group"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('profile_id.user_id', '=', user.id)]</field>
     </record>
     <record id="skill_group_rule_system" model="ir.rule">
@@ -61,7 +61,7 @@
     <record id="education_rule_user" model="ir.rule">
         <field name="name">Own profile education</field>
         <field name="model_id" ref="model_job_finder_education"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('profile_id.user_id', '=', user.id)]</field>
     </record>
     <record id="education_rule_system" model="ir.rule">
@@ -73,7 +73,7 @@
     <record id="training_rule_user" model="ir.rule">
         <field name="name">Own profile trainings</field>
         <field name="model_id" ref="model_job_finder_training"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('profile_id.user_id', '=', user.id)]</field>
     </record>
     <record id="training_rule_system" model="ir.rule">
@@ -85,7 +85,7 @@
     <record id="volunteering_rule_user" model="ir.rule">
         <field name="name">Own profile volunteering</field>
         <field name="model_id" ref="model_job_finder_volunteering"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('profile_id.user_id', '=', user.id)]</field>
     </record>
     <record id="volunteering_rule_system" model="ir.rule">
@@ -97,7 +97,7 @@
     <record id="spoken_language_rule_user" model="ir.rule">
         <field name="name">Own profile languages</field>
         <field name="model_id" ref="model_job_finder_spoken_language"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('profile_id.user_id', '=', user.id)]</field>
     </record>
     <record id="spoken_language_rule_system" model="ir.rule">
@@ -109,7 +109,7 @@
     <record id="project_metric_rule_user" model="ir.rule">
         <field name="name">Own project key outcomes</field>
         <field name="model_id" ref="model_job_finder_project_metric"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('project_id.profile_id.user_id', '=', user.id)]</field>
     </record>
     <record id="project_metric_rule_system" model="ir.rule">
@@ -121,7 +121,7 @@
     <record id="project_step_rule_user" model="ir.rule">
         <field name="name">Own project architecture steps</field>
         <field name="model_id" ref="model_job_finder_project_step"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('project_id.profile_id.user_id', '=', user.id)]</field>
     </record>
     <record id="project_step_rule_system" model="ir.rule">
@@ -133,7 +133,7 @@
     <record id="profile_figure_rule_user" model="ir.rule">
         <field name="name">Own profile key figures</field>
         <field name="model_id" ref="model_job_finder_profile_figure"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('profile_id.user_id', '=', user.id)]</field>
     </record>
     <record id="profile_figure_rule_system" model="ir.rule">
@@ -145,7 +145,7 @@
     <record id="cv_area_rule_user" model="ir.rule">
         <field name="name">Own CV areas</field>
         <field name="model_id" ref="model_job_finder_cv_area"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('profile_id.user_id', '=', user.id)]</field>
     </record>
     <record id="cv_area_rule_system" model="ir.rule">
@@ -157,7 +157,7 @@
     <record id="application_rule_user" model="ir.rule">
         <field name="name">Own applications</field>
         <field name="model_id" ref="model_job_finder_application"/>
-        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="groups" eval="[(4, ref('job_finder.group_job_finder_user'))]"/>
         <field name="domain_force">[('user_id', '=', user.id)]</field>
         <field name="perm_read" eval="True"/>
         <field name="perm_write" eval="True"/>

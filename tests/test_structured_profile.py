@@ -24,7 +24,7 @@ class TestStructuredProfile(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        group_user = cls.env.ref("base.group_user")
+        group_user = cls.env.ref("job_finder.group_job_finder_user")
         cls.owner = cls.env["res.users"].create({
             "name": "Structured Owner", "login": "structured-owner", "group_ids": [(6, 0, [group_user.id])],
         })

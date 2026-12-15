@@ -26,7 +26,7 @@ class TestProfileScreen(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        internal = [(6, 0, [cls.env.ref("base.group_user").id])]
+        internal = [(6, 0, [cls.env.ref("job_finder.group_job_finder_user").id])]
         cls.user = cls.env["res.users"].create({"name": "Job Seeker", "login": "job-seeker", "group_ids": internal})
         cls.other = cls.env["res.users"].create({"name": "Other Seeker", "login": "other-seeker", "group_ids": internal})
 

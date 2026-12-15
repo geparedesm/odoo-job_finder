@@ -18,7 +18,7 @@ class TestStructuredProfileForm(HttpCase):
         cls.user = cls.env["res.users"].create({
             "name": "Profile Form Reviewer",
             "login": "profile-form-reviewer",
-            "group_ids": [(6, 0, [cls.env.ref("base.group_user").id])],
+            "group_ids": [(6, 0, [cls.env.ref("job_finder.group_job_finder_user").id])],
         })
 
     def _form(self, user):

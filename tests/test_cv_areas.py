@@ -60,11 +60,11 @@ class CvAreasTestCase(TransactionCase):
         super().setUp()
         self.user = self.env["res.users"].create({
             "name": "Area Owner", "login": "area_owner",
-            "group_ids": [(6, 0, [self.env.ref("base.group_user").id])],
+            "group_ids": [(6, 0, [self.env.ref("job_finder.group_job_finder_user").id])],
         })
         self.other = self.env["res.users"].create({
             "name": "Area Other", "login": "area_other",
-            "group_ids": [(6, 0, [self.env.ref("base.group_user").id])],
+            "group_ids": [(6, 0, [self.env.ref("job_finder.group_job_finder_user").id])],
         })
         (self.profile, self.backend, self.frontend, self.hospitality,
          self.developer, self.bartender) = make_profile(self.env, self.user)

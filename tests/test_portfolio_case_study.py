@@ -17,11 +17,11 @@ class PortfolioCaseStudyTestCase(TransactionCase):
         super().setUp()
         self.user = self.env["res.users"].create({
             "name": "Case Owner", "login": "case_owner",
-            "group_ids": [(6, 0, [self.env.ref("base.group_user").id])],
+            "group_ids": [(6, 0, [self.env.ref("job_finder.group_job_finder_user").id])],
         })
         self.other_user = self.env["res.users"].create({
             "name": "Case Other", "login": "case_other",
-            "group_ids": [(6, 0, [self.env.ref("base.group_user").id])],
+            "group_ids": [(6, 0, [self.env.ref("job_finder.group_job_finder_user").id])],
         })
         self.profile = self.env["job.profile"].create({"user_id": self.user.id, "full_name": "Case Owner"})
         self.role = self.env["job_finder.experience"].create({

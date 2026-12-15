@@ -22,8 +22,8 @@ class TestApplication(TransactionCase):
         cls.user, cls.other, cls.admin, cls.portal = users.create([
             {"name": name, "login": login, "group_ids": [(6, 0, [cls.env.ref(group).id])]}
             for name, login, group in [
-                ("Applicant", "application-user", "base.group_user"),
-                ("Other applicant", "application-other", "base.group_user"),
+                ("Applicant", "application-user", "job_finder.group_job_finder_user"),
+                ("Other applicant", "application-other", "job_finder.group_job_finder_user"),
                 ("Application administrator", "application-admin", "base.group_system"),
                 ("Portal applicant", "application-portal", "base.group_portal"),
             ]

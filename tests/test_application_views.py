@@ -20,7 +20,7 @@ class TestApplicationViews(HttpCase):
         super().setUpClass()
         cls.user = cls.env["res.users"].create({
             "name": "Application UI User", "login": "application-ui-user",
-            "group_ids": [(6, 0, [cls.env.ref("base.group_user").id])],
+            "group_ids": [(6, 0, [cls.env.ref("job_finder.group_job_finder_user").id])],
         })
         cls.applications = cls.env["job_finder.application"].with_user(cls.user)
         cls.env["res.lang"]._activate_lang("es_ES")

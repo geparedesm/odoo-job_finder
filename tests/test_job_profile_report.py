@@ -18,11 +18,11 @@ class TestJobProfileReport(TransactionCase):
         super().setUpClass()
         cls.user = cls.env["res.users"].create({
             "name": "CV Report Owner", "login": "cv-report-owner",
-            "group_ids": [(6, 0, [cls.env.ref("base.group_user").id])],
+            "group_ids": [(6, 0, [cls.env.ref("job_finder.group_job_finder_user").id])],
         })
         cls.other = cls.env["res.users"].create({
             "name": "CV Report Other", "login": "cv-report-other",
-            "group_ids": [(6, 0, [cls.env.ref("base.group_user").id])],
+            "group_ids": [(6, 0, [cls.env.ref("job_finder.group_job_finder_user").id])],
         })
         cls.values = {
             "full_name": "Report Candidate", "headline": "Research Engineer",
